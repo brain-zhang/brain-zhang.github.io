@@ -3,7 +3,7 @@ layout: post
 title: "how to limit exists running docker container cpus"
 date: 2021-11-07 11:05:44 +0800
 comments: true
-categories: linux, docker, tools
+categories: linux docker tools
 ---
 
 ```

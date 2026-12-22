@@ -3,7 +3,7 @@ layout: post
 title: "未来的软件会如何发展"
 date: 2026-12-22 20:20:41 +0800
 comments: true
-categories: AI
+categories: ai
 ---
 
 大模型正在吞噬一切软件；小到边边角角的工具，大到操作系统，似乎没有软件能够幸免；
